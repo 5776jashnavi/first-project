@@ -1,4 +1,6 @@
-# first-project
-this is my first project
+# My first git project
 <br>
-hackathon 2026
+Hi! I'm Jashnavi.
+<br>
+I'm learning git and github.
+
